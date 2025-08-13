@@ -1,0 +1,101 @@
+[
+    {
+        "name": "Hall accueil",
+        "coords": [
+            0,
+            0,
+            200,
+            150
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-hall"
+    },
+    {
+        "name": "Bureau restreint",
+        "coords": [
+            210,
+            0,
+            310,
+            150
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-bureau"
+    },
+    {
+        "name": "Salle de crise",
+        "coords": [
+            0,
+            160,
+            150,
+            250
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-crise"
+    },
+    {
+        "name": "Comm Appels \u00e0 projet",
+        "coords": [
+            160,
+            160,
+            250,
+            220
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-comm-appels"
+    },
+    {
+        "name": "Comm R\u00e9seaux sociaux",
+        "coords": [
+            260,
+            160,
+            350,
+            220
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-comm-reseaux"
+    },
+    {
+        "name": "Diplomatique Crises",
+        "coords": [
+            0,
+            260,
+            150,
+            320
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-dipl-crises"
+    },
+    {
+        "name": "Diplomatique ONU",
+        "coords": [
+            160,
+            260,
+            250,
+            320
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-dipl-onu"
+    },
+    {
+        "name": "Diplomatique Conseil Europe",
+        "coords": [
+            260,
+            260,
+            350,
+            320
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-dipl-conseil"
+    },
+    {
+        "name": "Diplomatique UNESCO",
+        "coords": [
+            360,
+            260,
+            450,
+            320
+        ],
+        "type": "meet",
+        "link": "https://meet.google.com/fijc-dipl-unesco"
+    }
+]
